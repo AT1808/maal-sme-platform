@@ -1,10 +1,10 @@
 {
   "currency": "SAR",
   "metal": "XAU",
-  "nisab_85g_sar": "36559.83",
-  "price_sar_per_gram": "430.1157",
+  "nisab_85g_sar": "36615.00",
+  "price_sar_per_gram": "430.7647",
   "provider": "GoldAPI.io",
   "purity": "24k",
-  "quoted_at": "2026-12-31T13:44:40+00:00",
+  "quoted_at": "2027-01-01T14:17:27+00:00",
   "verification_status": "pending_sharia_advisor_review"
 }
